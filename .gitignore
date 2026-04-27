@@ -1,0 +1,17 @@
+生成 .gitignore
+"""
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.env
+*.db
+
+# 项目
+logs/
+data/*.json
+
+# OS
+.DS_Store
+Thumbs.db

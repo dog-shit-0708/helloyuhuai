@@ -1,0 +1,7 @@
+# 核心依赖
+openai>=1.0.0
+requests>=2.28.0
+python-dotenv>=1.0.0
+
+# Web框架（后续可能用，先留着）
+# flask>=3.0.0
